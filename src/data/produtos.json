@@ -1,7 +1,7 @@
 [
   {
     "id": "alcool-gel-70",
-    "nome": "Álcool gel 70° (All Clean antisséptico para mãos)",
+    "nome": "Álcool gel 70° (Asseptgel Cristal, Start)",
     "sinonimos": [
       "álcool 70",
       "álcool em gel",
@@ -9,29 +9,29 @@
       "etanol",
       "antisséptico",
       "higienizador de mãos",
-      "All Clean",
-      "Audax"
+      "Asseptgel",
+      "Start"
     ],
-    "fabricante": "Audax Química Ind. e Comércio de Produtos para Higiene e Limpeza Ltda.",
-    "revisao": "01/2024",
+    "fabricante": "Lima & Pergher Indústria e Comércio S/A (Start Química)",
+    "revisao": "2023-12-11",
     "pdf": "fichas/pdf/alcool-gel-70.pdf",
-    "telefoneEmergencia": "0800 722 6001",
-    "uso": "Antisséptico higienizador de mãos em gel (assepsia das mãos).",
+    "foto": "fichas/fotos/alcool-gel-70.jpg",
+    "telefoneEmergencia": "(34) 3292-6100",
+    "uso": "Higienizador de mãos (gel alcoólico antisséptico com aloe vera).",
     "perigos": [
       "Líquido e vapores altamente inflamáveis",
       "Provoca irritação ocular grave",
-      "Suspeito de provocar defeitos genéticos",
-      "Pode provocar danos ao fígado e ao sistema nervoso central por exposição repetida ou prolongada se ingerido",
-      "Suspeito de prejudicar a fertilidade ou o feto"
+      "Pode ser nocivo se ingerido"
     ],
     "primeirosSocorros": {
-      "inalacao": "Deixar a vítima respirar ar fresco. Em caso de intoxicação, procurar ajuda médica e levar esta FDS.",
-      "pele": "Em grandes quantidades, remover roupas e sapatos contaminados e lavar imediatamente as partes atingidas com água em abundância. Se houver sintomas, ligar para o CEATOX (0800 722 6001) ou procurar um médico levando a embalagem, o rótulo ou esta FDS.",
-      "olhos": "Lavar os olhos com água corrente por no mínimo 15 minutos, mantendo-os abertos. Remover lentes de contato, se for fácil, e enxaguar novamente. Se o desconforto persistir, consultar um médico levando a embalagem/rótulo e esta FDS.",
-      "ingestao": "NÃO INDUZIR O VÔMITO. Lavar a boca da vítima com água em abundância. Nunca dar nada por via oral a uma pessoa inconsciente. Ligar para o CEATOX (0800 722 6001) ou procurar um médico levando a embalagem, o rótulo ou esta FDS.",
-      "notasMedico": "Se necessário, tratamento sintomático com medidas de suporte, como correção de distúrbios hidroeletrolíticos e metabólicos.\n\nSintomas mais importantes: se ingerido, náusea, vômito, dor de cabeça, tontura, confusão mental, fadiga e efeito embriagante. Irritação ocular com vermelhidão e lacrimejamento; irritação e ressecamento da pele."
+      "geral": "Evitar contato com o produto ao socorrer a vítima. Manter a vítima em repouso e aquecida. Nunca dar nada por via oral a uma pessoa inconsciente. Se a pessoa engoliu o produto, não fazer respiração boca a boca: usar barreira de proteção ou ambu.",
+      "inalacao": "Remover a vítima para local arejado. Se não estiver respirando, fazer respiração artificial. Se a respiração estiver difícil, administrar oxigênio e procurar auxílio médico imediato.",
+      "pele": "Não aplicável (produto para uso nas mãos).",
+      "olhos": "Lavar imediatamente com água em abundância, levantando as pálpebras para facilitar a remoção dos resíduos. Procurar auxílio médico imediatamente.",
+      "ingestao": "Não provocar vômito. Ir imediatamente ao Centro de Intoxicações ou serviço de saúde mais próximo, levando o rótulo ou a embalagem. CEATOX: 0800 0148 110.",
+      "notasMedico": "A FISPQ não traz dados sobre sintomas nem notas específicas para o médico. Tratamento sintomático."
     },
-    "composicao": "Mistura.\n• Álcool etílico — CAS 64-17-5 — 70 a 90%\n• Carbômero — CAS 9003-01-4 — 0,1 a 1,0%"
+    "composicao": "Mistura.\n• Álcool etílico 96 °GL — CAS 64-17-5 — 70% (p/p)\nOutros ingredientes (sem concentração na FISPQ): água, extrato de aloe vera, carbômero, álcool isopropílico, parabenos, propilenoglicol e fragrância."
   },
   {
     "id": "alcool-isopropilico",
@@ -150,6 +150,7 @@
     "fabricante": "BASF S.A.",
     "revisao": "2020-10-29",
     "pdf": "fichas/pdf/suvinil-spray-sua-arte-fosco-branco.pdf",
+    "foto": "fichas/fotos/suvinil-spray-sua-arte-fosco-branco.jpg",
     "telefoneEmergencia": "0800 011 2273",
     "uso": "Aplicações decorativas (pulverizável).",
     "perigos": [
